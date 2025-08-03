@@ -1,0 +1,12 @@
+# Created for VS Code + Docker projects
+.vscode/
+.env
+node_modules/
+__pycache__/
+*.log
+*.pyc
+.DS_Store
+*.swp
+.idea/
+.docker/
+docker-compose.override.yml
